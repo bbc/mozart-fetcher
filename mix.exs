@@ -41,7 +41,7 @@ defmodule MozartFetcher.MixProject do
       {:bandit, "~> 1.16.0"},
       {:con_cache, "~> 1.1.1"},
       {:httpoison, "~> 1.8"},
-      {:hackney, "~> 1.20.1"},
+      {:hackney, "~> 1.25.0"},
       {:jason, "~> 1.4.4"},
       {:logger_file_backend, "~> 0.1.1"},
       {:parse_trans, "~> 3.4.2", override: true},
