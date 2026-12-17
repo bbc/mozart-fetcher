@@ -38,15 +38,15 @@ defmodule MozartFetcher.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:bandit, "~> 1.10.3"},
+      {:bandit, "~> 1.16.0"},
       {:con_cache, "~> 1.1.1"},
       {:httpoison, "~> 1.8"},
       {:hackney, "~> 1.20.1"},
       {:jason, "~> 1.4.4"},
-      {:logger_file_backend, "~> 0.0.14"},
+      {:logger_file_backend, "~> 0.1.1"},
       {:parse_trans, "~> 3.4.2", override: true},
-      {:telemetry, "~> 1.3.0"},
-      {:telemetry_metrics, "~> 1.1.0"},
+      {:telemetry, "~> 1.4.3"},
+      {:telemetry_metrics, "~> 1.2.0"},
       {:telemetry_metrics_statsd, "~> 0.7.2"},
       {:logger_backends, "~> 1.0"}
     ]
