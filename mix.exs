@@ -40,7 +40,7 @@ defmodule MozartFetcher.MixProject do
     [
       {:bandit, "~> 1.16.0"},
       {:con_cache, "~> 1.1.1"},
-      {:httpoison, "~> 1.8"},
+      {:httpoison, "~> 2.3"},
       {:hackney, "~> 1.25.0"},
       {:jason, "~> 1.4.4"},
       {:logger_file_backend, "~> 0.1.1"},
